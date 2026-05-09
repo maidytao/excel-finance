@@ -1,0 +1,7 @@
+interface:
+  display_name: "Excel Finance"
+  short_description: "Excel 费用汇总、财务测算与金额核对"
+  default_prompt: "Use $excel-finance to summarize, recalculate, and reconcile this Excel finance table."
+
+policy:
+  allow_implicit_invocation: true
